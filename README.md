@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./frozen pool.jpeg" alt="severus131499 banner" width="100%" />
+  <img src="./frozen%20pool.jpg" alt="severus131499 banner" width="100%" />
 </p>
 ## Hi there 👋
 
